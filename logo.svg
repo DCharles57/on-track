@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="On Track logo">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Outer token -->
+  <circle cx="128" cy="128" r="108" fill="url(#g1)" filter="url(#shadow)"/>
+  <circle cx="128" cy="128" r="106" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Subtle “graffiti” accent strokes -->
+  <path d="M42 146c18-10 38-14 56-12" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="8" stroke-linecap="round"/>
+  <path d="M155 60c20 6 38 18 52 34" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Track (2 rails) -->
+  <path d="M92 182V88c0-18 14-32 32-32h8c18 0 32 14 32 32v94"
+        fill="none" stroke="url(#g2)" stroke-width="10" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M116 182V92c0-8 6-14 14-14h-4c8 0 14 6 14 14v90"
+        fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-opacity="0.55"/>
+
+  <!-- Track ties -->
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round">
+    <path d="M94 160h68"/>
+    <path d="M94 140h68"/>
+    <path d="M94 120h68"/>
+    <path d="M94 100h68"/>
+  </g>
+
+  <!-- Arrow (next move) -->
+  <path d="M156 118l26 10-26 10" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 128h100" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Crown hint (NYC “Statue / crown” vibe) -->
+  <path d="M104 64l10 12 14-16 14 16 10-12"
+        fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- OT monogram -->
+  <text x="128" y="214" text-anchor="middle"
+        font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial"
+        font-size="28" font-weight="900" fill="#ffffff" fill-opacity="0.85" letter-spacing="2">
+    OT
+  </text>
+</svg>

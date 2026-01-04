@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>On Track</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="theme-calm">
+  <header class="topbar" role="banner">
+    <div class="brand">
+      <img class="brand__logo" src="logo.svg" alt="On Track logo" />
+      <div class="brand__text">
+        <h1 class="brand__name">On Track</h1>
+        <p class="brand__tagline">Know your next move.</p>
+      </div>
+    </div>
+
+    <div class="statusPill" id="statusPill" aria-live="polite">
+      <span class="statusPill__dot" aria-hidden="true"></span>
+      <span class="statusPill__text">Calm</span>
+    </div>
+  </header>
+
+  <main class="wrap" role="main">
+    <section class="card">
+      <h2 class="card__title">Train delay decision helper</h2>
+      <p class="card__sub">
+        Pick your line, enter delay minutes, get one clear recommendation.
+      </p>
+
+      <form id="delayForm" class="form" autocomplete="off">
+        <label class="field">
+          <span class="field__label">Train line</span>
+          <select id="trainLine" class="field__control" required>
+            <option value="" selected disabled>Select a line</option>
+            <option value="A">A</option><option value="C">C</option><option value="E">E</option>
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+            <option value="4">4</option><option value="5">5</option><option value="6">6</option>
+            <option value="7">7</option>
+            <option value="B">B</option><option value="D">D</option><option value="F">F</option><option value="M">M</option>
+            <option value="G">G</option>
+            <option value="J">J</option><option value="Z">Z</option>
+            <option value="L">L</option>
+            <option value="N">N</option><option value="Q">Q</option><option value="R">R</option><option value="W">W</option>
+            <option value="S">S</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Delay length (minutes)</span>
+          <input
+            id="delayMins"
+            class="field__control"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            max="180"
+            placeholder="e.g. 12"
+            required
+          />
+        </label>
+
+        <button class="btn" type="submit" id="checkBtn">
+          Check status
+        </button>
+
+        <p class="helper" id="helper" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="result" id="result" aria-live="polite" hidden>
+      <div class="result__header">
+        <div class="result__badge" id="resultBadge">✅ STAY</div>
+        <div class="result__meta" id="resultMeta">Line • Delay</div>
+      </div>
+
+      <p class="result__explain" id="resultExplain"></p>
+
+      <div class="result__footer">
+        <button class="btn btn--ghost" id="resetBtn" type="button">Reset</button>
+        <span class="result__hint" id="resultHint">Tip: keep it simple. One decision.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>NYC vibes, clarity first.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
